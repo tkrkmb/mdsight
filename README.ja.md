@@ -1,4 +1,9 @@
-# MdSight
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="MdSight" src="docs/logo-light.svg" height="70">
+  </picture>
+</h1>
 
 [![test](https://github.com/tkrkmb/mdsight/actions/workflows/test.yml/badge.svg)](https://github.com/tkrkmb/mdsight/actions/workflows/test.yml)
 [![release](https://img.shields.io/github/v/release/tkrkmb/mdsight)](https://github.com/tkrkmb/mdsight/releases/latest)
