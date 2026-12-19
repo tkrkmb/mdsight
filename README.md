@@ -8,6 +8,8 @@ English | [日本語](README.ja.md)
 
 Preview the Markdown you are editing in Neovim in a separate, GitHub-style window, without saving. The preview scrolls to follow your cursor, and a double-click in the preview moves Neovim to that line. `mdsight <file>` also works as a read-only viewer without Neovim.
 
+![Editing in Neovim on Ubuntu 26.04 while MdSight follows in the preview window](docs/demo.gif)
+
 ## Installation
 
 Supports macOS (Intel / Apple Silicon) and Linux (x86_64), with Neovim 0.10 or later. Linux needs WebKitGTK 4.1 (on Fedora: `sudo dnf install webkit2gtk4.1`).

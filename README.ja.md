@@ -8,6 +8,8 @@
 
 Neovimで編集中のMarkdownを、保存しなくてもGitHub風の表示で別ウィンドウにプレビューします。カーソル位置に追従してスクロールし、プレビュー側のダブルクリックでNeovimの該当行へ移動できます。`mdsight ファイル名`で、Neovimなしの読み取り専用ビューアとしても使えます。
 
+![Ubuntu 26.04でNeovimを編集し、MdSightのプレビューが追従する様子](docs/demo.gif)
+
 ## インストール
 
 macOS（Intel / Apple Silicon）とLinux（x86_64）、Neovim 0.10以上に対応しています。LinuxではWebKitGTK 4.1が必要です（Fedoraなら`sudo dnf install webkit2gtk4.1`）。
